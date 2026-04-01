@@ -1,0 +1,33 @@
+<svg width="1200" height="630" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#3a0613"/>
+      <stop offset="40%" style="stop-color:#5c0a1e"/>
+      <stop offset="70%" style="stop-color:#2d0a3e"/>
+      <stop offset="100%" style="stop-color:#1a0a0a"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#8a6d1b"/>
+      <stop offset="50%" style="stop-color:#c9a84c"/>
+      <stop offset="100%" style="stop-color:#e8d48b"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <!-- Border -->
+  <rect x="20" y="20" width="1160" height="590" fill="none" stroke="#c9a84c" stroke-width="3" rx="5"/>
+  <rect x="35" y="35" width="1130" height="560" fill="none" stroke="#c9a84c" stroke-width="1" opacity="0.4" rx="3"/>
+  <!-- Cross -->
+  <text x="600" y="160" font-family="serif" font-size="80" fill="#c9a84c" text-anchor="middle" opacity="0.8">&#10013;</text>
+  <!-- Title -->
+  <text x="600" y="280" font-family="Georgia, serif" font-size="72" font-weight="bold" fill="#c9a84c" text-anchor="middle" letter-spacing="8">SEMANA SANTA</text>
+  <!-- Subtitle -->
+  <text x="600" y="350" font-family="Georgia, serif" font-size="36" fill="#f5efe0" text-anchor="middle" letter-spacing="20">BARCELONA</text>
+  <!-- Year -->
+  <text x="600" y="440" font-family="Georgia, serif" font-size="90" fill="none" stroke="#c9a84c" stroke-width="2" text-anchor="middle" letter-spacing="30" opacity="0.5">2026</text>
+  <!-- Dates -->
+  <text x="600" y="510" font-family="Georgia, serif" font-size="22" fill="#e8dcc8" text-anchor="middle" font-style="italic">29 de marzo &#8212; 5 de abril</text>
+  <!-- Tagline -->
+  <text x="600" y="555" font-family="Georgia, serif" font-size="18" fill="#c9a84c" text-anchor="middle" letter-spacing="5">PROCESIONES &#183; COFRAD&#205;AS &#183; RUTAS &#183; HORARIOS &#183; EN VIVO</text>
+  <!-- Ornaments -->
+  <text x="600" y="590" font-family="serif" font-size="20" fill="#c9a84c" text-anchor="middle" opacity="0.6">&#9674; &#10049; &#9674;</text>
+</svg>

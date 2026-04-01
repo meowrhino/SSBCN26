@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Sitemap: https://meowrhino.github.io/SSBCN26/sitemap.xml
+
+# Semana Santa Barcelona 2026
+# https://meowrhino.github.io/SSBCN26/
