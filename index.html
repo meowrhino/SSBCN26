@@ -1,0 +1,2332 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Semana Santa Barcelona 2026 — Procesiones, Cofradías y Rutas</title>
+<meta name="description" content="Guía completa de la Semana Santa en Barcelona 2026. Procesiones en vivo, cofradías, rutas, horarios y tradiciones.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700;900&family=Cinzel:wght@400;500;600;700;800;900&family=EB+Garamond:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,500&family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&display=swap" rel="stylesheet">
+<style>
+/* ============================================
+   SEMANA SANTA BCN 2026 — BAROQUE STYLE
+   ============================================ */
+
+:root {
+  --gold: #c9a84c;
+  --gold-light: #e8d48b;
+  --gold-dark: #8a6d1b;
+  --burgundy: #5c0a1e;
+  --burgundy-deep: #3a0613;
+  --burgundy-light: #8b1538;
+  --cream: #f5efe0;
+  --cream-dark: #e8dcc8;
+  --black: #1a0a0a;
+  --purple: #2d0a3e;
+  --purple-light: #4a1463;
+  --red: #8b0000;
+  --white: #faf8f2;
+  --shadow-gold: rgba(201, 168, 76, 0.3);
+  --shadow-dark: rgba(0, 0, 0, 0.5);
+}
+
+*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: 'EB Garamond', 'Georgia', serif;
+  background: var(--cream);
+  color: var(--black);
+  line-height: 1.7;
+  overflow-x: hidden;
+}
+
+/* ---- ORNAMENTAL SVG PATTERNS ---- */
+.ornament {
+  display: block;
+  margin: 1.5rem auto;
+  text-align: center;
+  color: var(--gold);
+  font-size: 1.8rem;
+  letter-spacing: 0.5em;
+  user-select: none;
+  opacity: 0.8;
+}
+
+.ornament-sm {
+  font-size: 1.2rem;
+  letter-spacing: 0.3em;
+  margin: 0.8rem auto;
+}
+
+/* ---- BAROQUE BORDER FRAMES ---- */
+.baroque-frame {
+  border: 3px solid var(--gold);
+  padding: 2.5rem;
+  position: relative;
+  background: var(--white);
+  box-shadow: 0 0 30px rgba(201,168,76,0.15), inset 0 0 30px rgba(201,168,76,0.05);
+}
+
+.baroque-frame::before,
+.baroque-frame::after {
+  content: '';
+  position: absolute;
+  width: 40px;
+  height: 40px;
+  border: 3px solid var(--gold);
+}
+
+.baroque-frame::before {
+  top: 8px; left: 8px;
+  border-right: none; border-bottom: none;
+}
+
+.baroque-frame::after {
+  bottom: 8px; right: 8px;
+  border-left: none; border-top: none;
+}
+
+/* ---- NAVIGATION ---- */
+.main-nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+  background: linear-gradient(180deg, var(--burgundy-deep) 0%, var(--burgundy) 100%);
+  border-bottom: 3px solid var(--gold);
+  box-shadow: 0 4px 20px var(--shadow-dark);
+  transition: transform 0.3s;
+}
+
+.nav-inner {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0.6rem 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.nav-brand {
+  font-family: 'Cinzel Decorative', serif;
+  font-size: 1rem;
+  color: var(--gold);
+  text-decoration: none;
+  white-space: nowrap;
+  letter-spacing: 0.05em;
+}
+
+.nav-links {
+  display: flex;
+  gap: 0.3rem;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.nav-links a {
+  color: var(--cream);
+  text-decoration: none;
+  font-family: 'Cinzel', serif;
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  padding: 0.4rem 0.7rem;
+  border-radius: 2px;
+  transition: all 0.3s;
+  white-space: nowrap;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+  background: var(--gold);
+  color: var(--burgundy-deep);
+}
+
+.nav-toggle {
+  display: none;
+  background: none;
+  border: 2px solid var(--gold);
+  color: var(--gold);
+  font-size: 1.3rem;
+  padding: 0.3rem 0.6rem;
+  cursor: pointer;
+  font-family: 'Cinzel', serif;
+}
+
+/* ---- LIVE INDICATOR ---- */
+.live-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  background: linear-gradient(135deg, #8b0000, #cc0000);
+  color: #fff;
+  font-family: 'Cinzel', serif;
+  font-size: 0.65rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  padding: 0.25rem 0.7rem;
+  border-radius: 3px;
+  animation: pulse-badge 2s infinite;
+}
+
+.live-dot {
+  width: 8px;
+  height: 8px;
+  background: #ff4444;
+  border-radius: 50%;
+  animation: pulse-dot 1.5s infinite;
+}
+
+@keyframes pulse-dot {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.5; transform: scale(0.7); }
+}
+
+@keyframes pulse-badge {
+  0%, 100% { box-shadow: 0 0 5px rgba(204,0,0,0.5); }
+  50% { box-shadow: 0 0 15px rgba(204,0,0,0.8); }
+}
+
+/* ---- HERO SECTION ---- */
+.hero {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 6rem 1.5rem 3rem;
+  background:
+    radial-gradient(ellipse at 20% 50%, rgba(74,20,99,0.15) 0%, transparent 50%),
+    radial-gradient(ellipse at 80% 50%, rgba(139,0,0,0.1) 0%, transparent 50%),
+    radial-gradient(ellipse at 50% 0%, rgba(201,168,76,0.1) 0%, transparent 60%),
+    linear-gradient(180deg, var(--burgundy-deep) 0%, var(--burgundy) 30%, var(--purple) 60%, var(--black) 100%);
+  position: relative;
+  overflow: hidden;
+}
+
+.hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23c9a84c' fill-opacity='0.04'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+  opacity: 0.5;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 1;
+  max-width: 900px;
+}
+
+.hero-cross {
+  font-size: 3rem;
+  color: var(--gold);
+  margin-bottom: 1rem;
+  text-shadow: 0 0 30px rgba(201,168,76,0.5);
+  animation: glow 3s ease-in-out infinite;
+}
+
+@keyframes glow {
+  0%, 100% { text-shadow: 0 0 20px rgba(201,168,76,0.3); }
+  50% { text-shadow: 0 0 40px rgba(201,168,76,0.7), 0 0 80px rgba(201,168,76,0.3); }
+}
+
+.hero h1 {
+  font-family: 'Cinzel Decorative', serif;
+  font-size: clamp(2rem, 6vw, 4.5rem);
+  color: var(--gold);
+  line-height: 1.1;
+  margin-bottom: 0.5rem;
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+  letter-spacing: 0.05em;
+}
+
+.hero-subtitle {
+  font-family: 'Cinzel', serif;
+  font-size: clamp(1rem, 2.5vw, 1.5rem);
+  color: var(--cream);
+  margin-bottom: 0.5rem;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+}
+
+.hero-year {
+  font-family: 'Cinzel Decorative', serif;
+  font-size: clamp(3rem, 8vw, 7rem);
+  color: transparent;
+  -webkit-text-stroke: 2px var(--gold);
+  letter-spacing: 0.2em;
+  margin-bottom: 1rem;
+  opacity: 0.6;
+}
+
+.hero-dates {
+  font-family: 'EB Garamond', serif;
+  font-size: 1.2rem;
+  color: var(--cream-dark);
+  font-style: italic;
+  margin-bottom: 2rem;
+}
+
+.hero-cta {
+  display: inline-flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.btn {
+  display: inline-block;
+  font-family: 'Cinzel', serif;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+  padding: 0.9rem 2rem;
+  text-decoration: none;
+  border: 2px solid var(--gold);
+  color: var(--gold);
+  transition: all 0.4s;
+  position: relative;
+  overflow: hidden;
+}
+
+.btn::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: var(--gold);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.4s;
+  z-index: -1;
+}
+
+.btn:hover::before { transform: scaleX(1); }
+.btn:hover { color: var(--burgundy-deep); }
+
+.btn-primary {
+  background: var(--gold);
+  color: var(--burgundy-deep);
+}
+
+.btn-primary::before { background: var(--gold-light); }
+
+/* Scroll indicator */
+.scroll-hint {
+  position: absolute;
+  bottom: 2rem;
+  left: 50%;
+  transform: translateX(-50%);
+  color: var(--gold);
+  opacity: 0.6;
+  animation: bounce 2s infinite;
+  font-size: 1.5rem;
+}
+
+@keyframes bounce {
+  0%, 100% { transform: translateX(-50%) translateY(0); }
+  50% { transform: translateX(-50%) translateY(10px); }
+}
+
+/* ---- SECTIONS ---- */
+section {
+  padding: 4rem 1.5rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.section-full {
+  max-width: none;
+  padding-left: 0;
+  padding-right: 0;
+}
+
+.section-title {
+  font-family: 'Cinzel Decorative', serif;
+  font-size: clamp(1.5rem, 4vw, 2.5rem);
+  color: var(--burgundy);
+  text-align: center;
+  margin-bottom: 0.5rem;
+  letter-spacing: 0.05em;
+}
+
+.section-subtitle {
+  text-align: center;
+  font-style: italic;
+  color: var(--burgundy-light);
+  font-size: 1.1rem;
+  margin-bottom: 2rem;
+}
+
+/* ---- LIVE TRACKER SECTION ---- */
+#tracker {
+  background: linear-gradient(180deg, var(--burgundy-deep) 0%, var(--burgundy) 50%, var(--purple) 100%);
+  color: var(--cream);
+  padding: 4rem 1.5rem;
+  position: relative;
+}
+
+#tracker::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: url("data:image/svg+xml,%3Csvg width='40' height='40' viewBox='0 0 40 40' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='%23c9a84c' fill-opacity='0.03'%3E%3Cpath fill-rule='evenodd' d='M0 38.59l2.83-2.83 1.41 1.41L1.41 40H0v-1.41zM0 1.4l2.83 2.83 1.41-1.41L1.41 0H0v1.41zM38.59 40l-2.83-2.83 1.41-1.41L40 38.59V40h-1.41zM40 1.41l-2.83 2.83-1.41-1.41L38.59 0H40v1.41zM20 18.6l2.83-2.83 1.41 1.41L21.41 20l2.83 2.83-1.41 1.41L20 21.41l-2.83 2.83-1.41-1.41L18.59 20l-2.83-2.83 1.41-1.41L20 18.59z'/%3E%3C/g%3E%3C/svg%3E");
+}
+
+#tracker .section-title { color: var(--gold); }
+#tracker .section-subtitle { color: var(--gold-light); }
+
+.tracker-container {
+  position: relative;
+  z-index: 1;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.tracker-clock {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.tracker-time {
+  font-family: 'Cinzel Decorative', serif;
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  color: var(--gold);
+  text-shadow: 0 0 20px rgba(201,168,76,0.4);
+}
+
+.tracker-date {
+  font-family: 'Cinzel', serif;
+  font-size: 1rem;
+  color: var(--cream-dark);
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+}
+
+.tracker-status {
+  text-align: center;
+  padding: 1.5rem;
+  margin-bottom: 2rem;
+  border: 2px solid var(--gold);
+  background: rgba(201,168,76,0.08);
+}
+
+.tracker-status h3 {
+  font-family: 'Cinzel', serif;
+  color: var(--gold);
+  font-size: 1.2rem;
+  margin-bottom: 0.5rem;
+}
+
+.tracker-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+  gap: 1.5rem;
+}
+
+.tracker-card {
+  background: rgba(255,255,255,0.05);
+  border: 2px solid rgba(201,168,76,0.3);
+  padding: 1.5rem;
+  position: relative;
+  transition: all 0.3s;
+}
+
+.tracker-card:hover {
+  border-color: var(--gold);
+  box-shadow: 0 0 20px rgba(201,168,76,0.2);
+}
+
+.tracker-card.active-now {
+  border-color: #cc0000;
+  box-shadow: 0 0 25px rgba(204,0,0,0.3);
+  animation: card-pulse 3s infinite;
+}
+
+@keyframes card-pulse {
+  0%, 100% { box-shadow: 0 0 15px rgba(204,0,0,0.2); }
+  50% { box-shadow: 0 0 30px rgba(204,0,0,0.4); }
+}
+
+.tracker-card.past { opacity: 0.5; }
+
+.card-day-badge {
+  position: absolute;
+  top: -1px;
+  right: -1px;
+  background: var(--gold);
+  color: var(--burgundy-deep);
+  font-family: 'Cinzel', serif;
+  font-size: 0.65rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  padding: 0.3rem 0.8rem;
+}
+
+.card-cofradia {
+  font-family: 'Cinzel', serif;
+  font-size: 1rem;
+  color: var(--gold);
+  margin-bottom: 0.3rem;
+  padding-right: 80px;
+}
+
+.card-paso {
+  font-style: italic;
+  color: var(--cream-dark);
+  font-size: 0.95rem;
+  margin-bottom: 0.8rem;
+}
+
+.card-time {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 0.5rem;
+  font-family: 'Cinzel', serif;
+  font-size: 0.85rem;
+  color: var(--gold-light);
+}
+
+.card-progress {
+  height: 6px;
+  background: rgba(255,255,255,0.1);
+  border-radius: 3px;
+  margin: 0.8rem 0;
+  overflow: hidden;
+}
+
+.card-progress-bar {
+  height: 100%;
+  background: linear-gradient(90deg, var(--gold-dark), var(--gold), var(--gold-light));
+  border-radius: 3px;
+  transition: width 1s linear;
+}
+
+.card-location {
+  font-size: 0.9rem;
+  color: var(--cream);
+  padding: 0.5rem;
+  background: rgba(201,168,76,0.1);
+  border-left: 3px solid var(--gold);
+  margin-top: 0.5rem;
+}
+
+.card-location strong {
+  color: var(--gold);
+}
+
+.tracker-card .card-status-label {
+  display: inline-block;
+  font-family: 'Cinzel', serif;
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  padding: 0.2rem 0.6rem;
+  margin-bottom: 0.5rem;
+}
+
+.status-live {
+  background: #cc0000;
+  color: #fff;
+}
+
+.status-upcoming {
+  background: rgba(201,168,76,0.2);
+  color: var(--gold);
+  border: 1px solid var(--gold);
+}
+
+.status-finished {
+  background: rgba(255,255,255,0.1);
+  color: rgba(255,255,255,0.5);
+}
+
+/* ---- CALENDAR / SCHEDULE ---- */
+.calendar-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1.5rem;
+}
+
+.day-card {
+  border: 2px solid var(--gold);
+  background: var(--white);
+  overflow: hidden;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.day-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 30px rgba(201,168,76,0.2);
+}
+
+.day-card-header {
+  background: linear-gradient(135deg, var(--burgundy) 0%, var(--burgundy-deep) 100%);
+  padding: 1rem 1.2rem;
+  border-bottom: 3px solid var(--gold);
+}
+
+.day-card-header h3 {
+  font-family: 'Cinzel Decorative', serif;
+  color: var(--gold);
+  font-size: 1.1rem;
+  margin-bottom: 0.2rem;
+}
+
+.day-card-header .day-date {
+  font-family: 'EB Garamond', serif;
+  color: var(--cream-dark);
+  font-style: italic;
+  font-size: 0.95rem;
+}
+
+.day-card-body {
+  padding: 1.2rem;
+}
+
+.event-item {
+  padding: 0.8rem 0;
+  border-bottom: 1px solid var(--cream-dark);
+}
+
+.event-item:last-child { border-bottom: none; }
+
+.event-time {
+  font-family: 'Cinzel', serif;
+  font-size: 0.8rem;
+  color: var(--burgundy);
+  font-weight: 700;
+  letter-spacing: 0.05em;
+}
+
+.event-name {
+  font-weight: 600;
+  color: var(--black);
+  margin: 0.2rem 0;
+}
+
+.event-location {
+  font-size: 0.85rem;
+  font-style: italic;
+  color: #666;
+}
+
+.event-tag {
+  display: inline-block;
+  font-family: 'Cinzel', serif;
+  font-size: 0.6rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  padding: 0.15rem 0.5rem;
+  margin-top: 0.3rem;
+  border: 1px solid;
+}
+
+.tag-procesion { color: var(--burgundy); border-color: var(--burgundy); }
+.tag-liturgia { color: var(--purple-light); border-color: var(--purple-light); }
+.tag-espectaculo { color: var(--gold-dark); border-color: var(--gold-dark); }
+.tag-viacrucis { color: var(--red); border-color: var(--red); }
+
+/* ---- COFRADIAS SECTION ---- */
+.cofradia-card {
+  margin-bottom: 2.5rem;
+  border: 2px solid var(--gold);
+  background: var(--white);
+  overflow: hidden;
+}
+
+.cofradia-header {
+  background: linear-gradient(135deg, var(--burgundy-deep) 0%, var(--burgundy) 60%, var(--purple) 100%);
+  padding: 1.5rem 2rem;
+  border-bottom: 3px solid var(--gold);
+  position: relative;
+}
+
+.cofradia-header::after {
+  content: '';
+  position: absolute;
+  bottom: -3px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 40px;
+  height: 3px;
+  background: var(--gold-light);
+}
+
+.cofradia-header h3 {
+  font-family: 'Cinzel', serif;
+  font-size: clamp(1rem, 2.5vw, 1.3rem);
+  color: var(--gold);
+  margin-bottom: 0.3rem;
+  line-height: 1.3;
+}
+
+.cofradia-header .church-name {
+  font-family: 'EB Garamond', serif;
+  color: var(--cream-dark);
+  font-style: italic;
+  font-size: 1rem;
+}
+
+.cofradia-body {
+  padding: 2rem;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+}
+
+.cofradia-info h4 {
+  font-family: 'Cinzel', serif;
+  font-size: 0.85rem;
+  color: var(--burgundy);
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  margin-bottom: 0.5rem;
+  padding-bottom: 0.3rem;
+  border-bottom: 1px solid var(--gold);
+}
+
+.cofradia-info p {
+  margin-bottom: 1rem;
+  font-size: 0.95rem;
+}
+
+.route-steps {
+  list-style: none;
+  position: relative;
+  padding-left: 1.5rem;
+}
+
+.route-steps::before {
+  content: '';
+  position: absolute;
+  left: 0.4rem;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background: linear-gradient(180deg, var(--gold), var(--gold-dark));
+}
+
+.route-steps li {
+  position: relative;
+  padding: 0.3rem 0;
+  font-size: 0.9rem;
+}
+
+.route-steps li::before {
+  content: '';
+  position: absolute;
+  left: -1.2rem;
+  top: 0.65rem;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--gold);
+  border: 2px solid var(--burgundy);
+}
+
+.route-steps li:first-child::before,
+.route-steps li:last-child::before {
+  background: var(--burgundy);
+  border-color: var(--gold);
+  width: 12px;
+  height: 12px;
+  left: -1.3rem;
+}
+
+.founded-badge {
+  display: inline-block;
+  background: var(--gold);
+  color: var(--burgundy-deep);
+  font-family: 'Cinzel', serif;
+  font-size: 0.65rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  padding: 0.15rem 0.5rem;
+  margin-bottom: 0.5rem;
+}
+
+/* ---- CULTURE / TRADITIONS SECTION ---- */
+.traditions-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 1.5rem;
+}
+
+.tradition-card {
+  border: 2px solid var(--gold);
+  background: var(--white);
+  padding: 2rem;
+  text-align: center;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.tradition-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 30px rgba(201,168,76,0.2);
+}
+
+.tradition-icon {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+.tradition-card h3 {
+  font-family: 'Cinzel', serif;
+  font-size: 1.1rem;
+  color: var(--burgundy);
+  margin-bottom: 0.5rem;
+}
+
+.tradition-card p {
+  font-size: 0.92rem;
+  color: #444;
+  text-align: left;
+}
+
+/* ---- CHURCHES / LANDMARKS ---- */
+.churches-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1.5rem;
+}
+
+.church-card {
+  border: 2px solid var(--gold);
+  background: var(--white);
+  padding: 1.5rem;
+  position: relative;
+  transition: all 0.3s;
+}
+
+.church-card:hover {
+  box-shadow: 0 4px 20px rgba(201,168,76,0.2);
+}
+
+.church-card h3 {
+  font-family: 'Cinzel', serif;
+  font-size: 1rem;
+  color: var(--burgundy);
+  margin-bottom: 0.3rem;
+}
+
+.church-card .church-location {
+  font-style: italic;
+  color: #666;
+  font-size: 0.9rem;
+  margin-bottom: 0.8rem;
+}
+
+.church-card p {
+  font-size: 0.9rem;
+}
+
+/* ---- HISTORY SECTION ---- */
+.history-content {
+  columns: 2;
+  column-gap: 3rem;
+  text-align: justify;
+}
+
+.history-content p {
+  margin-bottom: 1rem;
+  font-size: 1rem;
+  break-inside: avoid;
+}
+
+.history-content p:first-of-type::first-letter {
+  font-family: 'Cinzel Decorative', serif;
+  font-size: 3.5rem;
+  float: left;
+  line-height: 1;
+  margin-right: 0.3rem;
+  color: var(--burgundy);
+}
+
+.history-highlight {
+  background: linear-gradient(135deg, var(--cream), var(--cream-dark));
+  border-left: 4px solid var(--gold);
+  padding: 1.2rem 1.5rem;
+  margin: 1.5rem 0;
+  font-style: italic;
+  break-inside: avoid;
+  column-span: all;
+}
+
+/* ---- MAP SECTION ---- */
+.map-container {
+  position: relative;
+  width: 100%;
+  max-width: 900px;
+  margin: 0 auto;
+  background: var(--cream-dark);
+  border: 3px solid var(--gold);
+  padding: 1rem;
+  min-height: 400px;
+}
+
+.map-svg {
+  width: 100%;
+  height: auto;
+}
+
+.map-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  justify-content: center;
+  margin-top: 1rem;
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-family: 'Cinzel', serif;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.legend-dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+}
+
+/* ---- FOOTER ---- */
+footer {
+  background: linear-gradient(180deg, var(--burgundy-deep) 0%, var(--black) 100%);
+  border-top: 3px solid var(--gold);
+  padding: 3rem 1.5rem;
+  text-align: center;
+  color: var(--cream-dark);
+}
+
+footer .footer-cross {
+  font-size: 2.5rem;
+  color: var(--gold);
+  margin-bottom: 1rem;
+}
+
+footer h3 {
+  font-family: 'Cinzel Decorative', serif;
+  color: var(--gold);
+  font-size: 1.2rem;
+  margin-bottom: 0.5rem;
+}
+
+footer p {
+  font-size: 0.9rem;
+  max-width: 600px;
+  margin: 0.3rem auto;
+}
+
+footer .footer-note {
+  margin-top: 2rem;
+  font-size: 0.8rem;
+  opacity: 0.6;
+  font-style: italic;
+}
+
+/* ---- TABS ---- */
+.tab-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3rem;
+  justify-content: center;
+  margin-bottom: 2rem;
+}
+
+.tab-btn {
+  font-family: 'Cinzel', serif;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  padding: 0.6rem 1.2rem;
+  border: 2px solid var(--gold);
+  background: var(--white);
+  color: var(--burgundy);
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.tab-btn.active,
+.tab-btn:hover {
+  background: var(--gold);
+  color: var(--burgundy-deep);
+}
+
+.tab-panel { display: none; }
+.tab-panel.active { display: block; }
+
+/* ---- RESPONSIVE ---- */
+@media (max-width: 900px) {
+  .cofradia-body {
+    grid-template-columns: 1fr;
+  }
+
+  .history-content {
+    columns: 1;
+  }
+
+  .nav-links { display: none; }
+  .nav-links.open {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    padding: 0.5rem 0;
+  }
+  .nav-toggle { display: block; }
+}
+
+@media (max-width: 600px) {
+  .tracker-cards {
+    grid-template-columns: 1fr;
+  }
+
+  .calendar-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-year {
+    -webkit-text-stroke: 1px var(--gold);
+  }
+
+  .baroque-frame {
+    padding: 1.5rem;
+  }
+}
+
+/* ---- SCROLL ANIMATIONS ---- */
+.fade-in {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.8s, transform 0.8s;
+}
+
+.fade-in.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ---- NEIGHBORHOOD ACCORDION ---- */
+.accordion-item {
+  border: 1px solid var(--gold);
+  margin-bottom: 0.5rem;
+  background: var(--white);
+}
+
+.accordion-header {
+  font-family: 'Cinzel', serif;
+  font-size: 0.9rem;
+  padding: 0.8rem 1.2rem;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: var(--burgundy);
+  transition: background 0.3s;
+}
+
+.accordion-header:hover {
+  background: rgba(201,168,76,0.1);
+}
+
+.accordion-header .arrow {
+  transition: transform 0.3s;
+  color: var(--gold);
+}
+
+.accordion-item.open .accordion-header .arrow {
+  transform: rotate(180deg);
+}
+
+.accordion-body {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.4s ease-out;
+  padding: 0 1.2rem;
+}
+
+.accordion-item.open .accordion-body {
+  max-height: 600px;
+  padding: 0 1.2rem 1rem;
+}
+
+/* ---- SPECIAL: SAGRADA FAMILIA BANNER ---- */
+.sagrada-banner {
+  background: linear-gradient(135deg, var(--purple) 0%, var(--burgundy-deep) 50%, var(--burgundy) 100%);
+  border: 3px solid var(--gold);
+  padding: 2rem;
+  text-align: center;
+  color: var(--cream);
+  margin: 2rem 0;
+  position: relative;
+  overflow: hidden;
+}
+
+.sagrada-banner::before {
+  content: '';
+  position: absolute;
+  inset: 5px;
+  border: 1px solid rgba(201,168,76,0.3);
+  pointer-events: none;
+}
+
+.sagrada-banner h3 {
+  font-family: 'Cinzel Decorative', serif;
+  color: var(--gold);
+  font-size: 1.4rem;
+  margin-bottom: 0.5rem;
+}
+
+.sagrada-banner p {
+  max-width: 600px;
+  margin: 0.5rem auto;
+  font-size: 0.95rem;
+}
+
+.sagrada-times {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  margin-top: 1rem;
+  flex-wrap: wrap;
+}
+
+.sagrada-time {
+  background: rgba(201,168,76,0.15);
+  border: 1px solid var(--gold);
+  padding: 0.5rem 1.2rem;
+  font-family: 'Cinzel', serif;
+  color: var(--gold);
+}
+</style>
+</head>
+<body>
+
+<!-- ==================== NAVIGATION ==================== -->
+<nav class="main-nav" id="mainNav">
+  <div class="nav-inner">
+    <a href="#hero" class="nav-brand">&#10013; SSanta BCN</a>
+    <button class="nav-toggle" id="navToggle" aria-label="Menu">&#9776;</button>
+    <div class="nav-links" id="navLinks">
+      <a href="#tracker">En Vivo</a>
+      <a href="#programa">Programa</a>
+      <a href="#cofradias">Cofrad&iacute;as</a>
+      <a href="#iglesias">Iglesias</a>
+      <a href="#mapa">Mapa</a>
+      <a href="#tradiciones">Tradiciones</a>
+      <a href="#historia">Historia</a>
+      <a href="#barrios">Barrios</a>
+    </div>
+  </div>
+</nav>
+
+<!-- ==================== HERO ==================== -->
+<header class="hero" id="hero">
+  <div class="hero-content">
+    <div class="hero-cross">&#10013;</div>
+    <h1>Semana Santa</h1>
+    <p class="hero-subtitle">Barcelona</p>
+    <div class="hero-year">2026</div>
+    <p class="hero-dates">Del 29 de marzo al 5 de abril &mdash; Domingo de Ramos a Domingo de Resurrecci&oacute;n</p>
+    <div class="ornament ornament-sm">&loz; &#10049; &loz;</div>
+    <div class="hero-cta">
+      <a href="#tracker" class="btn btn-primary">&#9684; Seguimiento en Vivo</a>
+      <a href="#programa" class="btn">Ver Programa</a>
+    </div>
+  </div>
+  <div class="scroll-hint">&#9661;</div>
+</header>
+
+<!-- ==================== LIVE TRACKER ==================== -->
+<section id="tracker" class="section-full">
+  <div class="tracker-container">
+    <h2 class="section-title">&#9684; Seguimiento en Vivo</h2>
+    <p class="section-subtitle">Descubre qu&eacute; procesiones est&aacute;n en la calle ahora mismo</p>
+
+    <div class="tracker-clock">
+      <div class="tracker-time" id="liveTime">--:--:--</div>
+      <div class="tracker-date" id="liveDate">Cargando...</div>
+    </div>
+
+    <div class="tracker-status" id="trackerStatus">
+      <h3 id="statusTitle">Comprobando procesiones...</h3>
+      <p id="statusText">Calculando estado actual de la Semana Santa...</p>
+    </div>
+
+    <div class="tracker-cards" id="trackerCards">
+      <!-- Filled by JS -->
+    </div>
+  </div>
+</section>
+
+<!-- ==================== SAGRADA FAMILIA BANNER ==================== -->
+<section style="max-width:1200px;margin:0 auto;padding:2rem 1.5rem;">
+  <div class="sagrada-banner fade-in">
+    <h3>&#10024; Sagrada Familia &mdash; Espect&aacute;culo de Luz</h3>
+    <p>La Fachada de la Pasi&oacute;n cobra vida con un espect&aacute;culo de videomapping que narra los momentos principales de la Pasi&oacute;n y Muerte de Jes&uacute;s. Gratuito y abierto al p&uacute;blico.</p>
+    <p><strong>29, 30 y 31 de marzo de 2026</strong></p>
+    <div class="sagrada-times">
+      <div class="sagrada-time">21:00h &mdash; Catal&agrave;</div>
+      <div class="sagrada-time">21:30h &mdash; Castellano</div>
+    </div>
+    <p style="margin-top:1rem;font-size:0.85rem;opacity:0.7;">Duraci&oacute;n: 25 minutos cada pase &mdash; Fachada de la Pasi&oacute;n (C/ Sardenya)</p>
+  </div>
+</section>
+
+<!-- ==================== PROGRAMA / CALENDAR ==================== -->
+<section id="programa">
+  <h2 class="section-title">Programa de Semana Santa</h2>
+  <p class="section-subtitle">Todos los actos, d&iacute;a a d&iacute;a</p>
+  <div class="ornament">&loz; &#10013; &loz;</div>
+
+  <div class="calendar-grid">
+    <!-- DOMINGO DE RAMOS -->
+    <div class="day-card fade-in">
+      <div class="day-card-header">
+        <h3>Domingo de Ramos</h3>
+        <span class="day-date">29 de marzo</span>
+      </div>
+      <div class="day-card-body">
+        <div class="event-item">
+          <div class="event-time">10:00 &ndash; 13:00</div>
+          <div class="event-name">Procesi&oacute;n de la Borriquita</div>
+          <div class="event-location">Pza. Sant Agust&iacute; &rarr; Ramblas &rarr; Portal de l'&Agrave;ngel</div>
+          <span class="event-tag tag-procesion">Procesi&oacute;n</span>
+        </div>
+        <div class="event-item">
+          <div class="event-time">11:00</div>
+          <div class="event-name">Bendici&oacute;n de Palmas &mdash; Catedral</div>
+          <div class="event-location">Pla de la Seu, presidida por Card. Omella</div>
+          <span class="event-tag tag-liturgia">Liturgia</span>
+        </div>
+        <div class="event-item">
+          <div class="event-time">12:00</div>
+          <div class="event-name">Celebraci&oacute;n Sagrada Familia</div>
+          <div class="event-location">Bas&iacute;lica Sagrada Familia</div>
+          <span class="event-tag tag-liturgia">Liturgia</span>
+        </div>
+        <div class="event-item">
+          <div class="event-time">17:00 &ndash; 21:30</div>
+          <div class="event-name">Procesi&oacute;n del Cristo de la Buena Muerte</div>
+          <div class="event-location">Sta. Anna &rarr; Catedral &rarr; Merce</div>
+          <span class="event-tag tag-procesion">Procesi&oacute;n</span>
+        </div>
+        <div class="event-item">
+          <div class="event-time">21:00 / 21:30</div>
+          <div class="event-name">Videomapping Sagrada Familia</div>
+          <div class="event-location">Fachada de la Pasi&oacute;n</div>
+          <span class="event-tag tag-espectaculo">Espect&aacute;culo</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- LUNES SANTO -->
+    <div class="day-card fade-in">
+      <div class="day-card-header">
+        <h3>Lunes Santo</h3>
+        <span class="day-date">30 de marzo</span>
+      </div>
+      <div class="day-card-body">
+        <div class="event-item">
+          <div class="event-time">21:00 / 21:30</div>
+          <div class="event-name">Videomapping Sagrada Familia</div>
+          <div class="event-location">Fachada de la Pasi&oacute;n</div>
+          <span class="event-tag tag-espectaculo">Espect&aacute;culo</span>
+        </div>
+        <div class="event-item">
+          <div class="event-time">Todo el d&iacute;a</div>
+          <div class="event-name">Celebraciones parroquiales</div>
+          <div class="event-location">Diversas parroquias de Barcelona</div>
+          <span class="event-tag tag-liturgia">Liturgia</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- MARTES SANTO -->
+    <div class="day-card fade-in">
+      <div class="day-card-header">
+        <h3>Martes Santo</h3>
+        <span class="day-date">31 de marzo</span>
+      </div>
+      <div class="day-card-body">
+        <div class="event-item">
+          <div class="event-time">11:00</div>
+          <div class="event-name">Misa Crismal</div>
+          <div class="event-location">Catedral de Barcelona</div>
+          <span class="event-tag tag-liturgia">Liturgia</span>
+        </div>
+        <div class="event-item">
+          <div class="event-time">21:00 / 21:30</div>
+          <div class="event-name">Videomapping Sagrada Familia</div>
+          <div class="event-location">Fachada de la Pasi&oacute;n (&#250;ltimo d&iacute;a)</div>
+          <span class="event-tag tag-espectaculo">Espect&aacute;culo</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- MIERCOLES SANTO -->
+    <div class="day-card fade-in">
+      <div class="day-card-header">
+        <h3>Mi&eacute;rcoles Santo</h3>
+        <span class="day-date">1 de abril</span>
+      </div>
+      <div class="day-card-body">
+        <div class="event-item">
+          <div class="event-time">Todo el d&iacute;a</div>
+          <div class="event-name">Celebraciones parroquiales</div>
+          <div class="event-location">Parroquias de Barcelona</div>
+          <span class="event-tag tag-liturgia">Liturgia</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- JUEVES SANTO -->
+    <div class="day-card fade-in">
+      <div class="day-card-header">
+        <h3>Jueves Santo</h3>
+        <span class="day-date">2 de abril</span>
+      </div>
+      <div class="day-card-body">
+        <div class="event-item">
+          <div class="event-time">19:00</div>
+          <div class="event-name">Misa de la Cena del Se&ntilde;or</div>
+          <div class="event-location">Catedral de Barcelona</div>
+          <span class="event-tag tag-liturgia">Liturgia</span>
+        </div>
+        <div class="event-item">
+          <div class="event-time">20:00</div>
+          <div class="event-name">Misa de la &Uacute;ltima Cena</div>
+          <div class="event-location">Bas&iacute;lica Sagrada Familia</div>
+          <span class="event-tag tag-liturgia">Liturgia</span>
+        </div>
+        <div class="event-item">
+          <div class="event-time">21:00 &ndash; 22:30</div>
+          <div class="event-name">V&iacute;a Crucis de la Sangre</div>
+          <div class="event-location">Pza. del Pi &rarr; Barrio G&oacute;tico &rarr; Catedral &rarr; Pi</div>
+          <span class="event-tag tag-viacrucis">V&iacute;a Crucis</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- VIERNES SANTO -->
+    <div class="day-card fade-in">
+      <div class="day-card-header">
+        <h3>Viernes Santo</h3>
+        <span class="day-date">3 de abril</span>
+      </div>
+      <div class="day-card-body">
+        <div class="event-item">
+          <div class="event-time">15:00</div>
+          <div class="event-name">Serm&oacute;n de las Siete Palabras</div>
+          <div class="event-location">Santo Cristo de Lepanto &mdash; Catedral</div>
+          <span class="event-tag tag-liturgia">Liturgia</span>
+        </div>
+        <div class="event-item">
+          <div class="event-time">17:00 &ndash; 23:00</div>
+          <div class="event-name">Proc. Gran Poder y Macarena</div>
+          <div class="event-location">Pza. Sant Agust&iacute; &rarr; Ramblas &rarr; Catedral &rarr; Pi</div>
+          <span class="event-tag tag-procesion">Procesi&oacute;n</span>
+        </div>
+        <div class="event-item">
+          <div class="event-time">18:00 &ndash; 23:00</div>
+          <div class="event-name">Proc. Ntra. Sra. de las Angustias</div>
+          <div class="event-location">Sant Jaume &rarr; Ramblas &rarr; Pi &rarr; Catedral</div>
+          <span class="event-tag tag-procesion">Procesi&oacute;n</span>
+        </div>
+        <div class="event-item">
+          <div class="event-time">18:30</div>
+          <div class="event-name">Conmemoraci&oacute;n de la Pasi&oacute;n</div>
+          <div class="event-location">Bas&iacute;lica Sagrada Familia</div>
+          <span class="event-tag tag-liturgia">Liturgia</span>
+        </div>
+        <div class="event-item">
+          <div class="event-time">19:00</div>
+          <div class="event-name">V&iacute;a Crucis de la Catedral</div>
+          <div class="event-location">Av. de la Catedral</div>
+          <span class="event-tag tag-viacrucis">V&iacute;a Crucis</span>
+        </div>
+        <div class="event-item">
+          <div class="event-time">21:00 &ndash; 23:00</div>
+          <div class="event-name">V&iacute;a Crucis Sagrada Familia</div>
+          <div class="event-location">Ante la Fachada de la Pasi&oacute;n</div>
+          <span class="event-tag tag-viacrucis">V&iacute;a Crucis</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- SABADO SANTO -->
+    <div class="day-card fade-in">
+      <div class="day-card-header">
+        <h3>S&aacute;bado Santo</h3>
+        <span class="day-date">4 de abril</span>
+      </div>
+      <div class="day-card-body">
+        <div class="event-item">
+          <div class="event-time">12:00</div>
+          <div class="event-name">Unci&oacute;n de Catec&uacute;menos</div>
+          <div class="event-location">Iglesia de San Felipe Neri</div>
+          <span class="event-tag tag-liturgia">Liturgia</span>
+        </div>
+        <div class="event-item">
+          <div class="event-time">20:00</div>
+          <div class="event-name">Vigilia Pascual</div>
+          <div class="event-location">Catedral &mdash; presidida por Card. Omella</div>
+          <span class="event-tag tag-liturgia">Liturgia</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- DOMINGO DE RESURRECCION -->
+    <div class="day-card fade-in">
+      <div class="day-card-header">
+        <h3>Domingo de Resurrecci&oacute;n</h3>
+        <span class="day-date">5 de abril</span>
+      </div>
+      <div class="day-card-body">
+        <div class="event-item">
+          <div class="event-time">08:45 &ndash; 10:00</div>
+          <div class="event-name">Procesi&oacute;n de la Resurrecci&oacute;n</div>
+          <div class="event-location">Arc de Sant Agust&iacute; &rarr; Hospital &rarr; Sant Agust&iacute;</div>
+          <span class="event-tag tag-procesion">Procesi&oacute;n</span>
+        </div>
+        <div class="event-item">
+          <div class="event-time">09:00</div>
+          <div class="event-name">Misa Internacional</div>
+          <div class="event-location">Bas&iacute;lica Sagrada Familia</div>
+          <span class="event-tag tag-liturgia">Liturgia</span>
+        </div>
+        <div class="event-item">
+          <div class="event-time">12:00</div>
+          <div class="event-name">Misa Solemne con bendici&oacute;n papal</div>
+          <div class="event-location">Catedral de Barcelona</div>
+          <span class="event-tag tag-liturgia">Liturgia</span>
+        </div>
+        <div class="event-item">
+          <div class="event-time">12:00</div>
+          <div class="event-name">Misa de Pascua</div>
+          <div class="event-location">Santa Mar&iacute;a del Mar</div>
+          <span class="event-tag tag-liturgia">Liturgia</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== COFRADIAS ==================== -->
+<section id="cofradias">
+  <h2 class="section-title">Las Cofrad&iacute;as de Barcelona</h2>
+  <p class="section-subtitle">Las hermandades que mantienen viva la tradici&oacute;n procesional en la Ciudad Condal</p>
+  <div class="ornament">&loz; &#10013; &loz;</div>
+
+  <!-- COFRADIA 1: GRAN PODER Y MACARENA -->
+  <div class="cofradia-card fade-in">
+    <div class="cofradia-header">
+      <h3>Pontificia y Real Hermandad de Nuestro Padre Jes&uacute;s del Gran Poder y Mar&iacute;a Sant&iacute;sima de la Esperanza Macarena</h3>
+      <span class="church-name">Parroquia de Sant Agust&iacute; &mdash; Pla&ccedil;a de Sant Agust&iacute;, 2 (El Raval)</span>
+    </div>
+    <div class="cofradia-body">
+      <div class="cofradia-info">
+        <span class="founded-badge">Fundada en 1965</span>
+        <h4>Historia</h4>
+        <p>Fundada por inmigrantes andaluces devotos de la Macarena de Sevilla. Con autorizaci&oacute;n de la Hermandad sevillana, realiz&oacute; su primera Estaci&oacute;n de Penitencia en 1966. Ostenta los t&iacute;tulos de Pontificia y Real, habiendo contado entre sus miembros con figuras como Pascual Maragall y Jordi Pujol. Es el motor principal de la recuperaci&oacute;n procesional en Barcelona.</p>
+        <h4>Pasos</h4>
+        <p><strong>Nuestro Padre Jes&uacute;s del Gran Poder:</strong> Imagen de Cristo portando la cruz, acompa&ntilde;ado de nazarenos con capirote.</p>
+        <p><strong>Mar&iacute;a Sma. de la Esperanza Macarena:</strong> Imagen de la Virgen bajo palio, con candelabros y ornamentos florales.</p>
+      </div>
+      <div class="cofradia-info">
+        <h4>Procesiones 2026</h4>
+        <p><strong>Borriquita</strong> &mdash; Dom. de Ramos (29 mar), 10:00&ndash;13:00</p>
+        <p><strong>Gran Poder y Macarena</strong> &mdash; Vie. Santo (3 abr), 17:00&ndash;23:00</p>
+        <p><strong>Resurrecci&oacute;n</strong> &mdash; Dom. Pascua (5 abr), 08:45&ndash;10:00</p>
+        <h4>Ruta del Viernes Santo</h4>
+        <ol class="route-steps">
+          <li>Pza. de Sant Agust&iacute;</li>
+          <li>C/ del Hospital</li>
+          <li>Pla de la Boqueria</li>
+          <li>Las Ramblas (hacia arriba)</li>
+          <li>C/ de Santa Anna</li>
+          <li>Av. Portal de l'&Agrave;ngel</li>
+          <li>C/ dels Arcs</li>
+          <li>Av. de la Catedral / Pla&ccedil;a Nova</li>
+          <li>C/ dels Boters &rarr; C/ del Pi</li>
+          <li>Pza. del Pi</li>
+          <li>C/ Cardenal Casanyas &rarr; Boqueria</li>
+          <li>C/ del Hospital &rarr; Pza. de Sant Agust&iacute;</li>
+        </ol>
+      </div>
+    </div>
+  </div>
+
+  <!-- COFRADIA 2: BUENA MUERTE -->
+  <div class="cofradia-card fade-in">
+    <div class="cofradia-header">
+      <h3>Congregaci&oacute;n del Sant&iacute;simo Cristo de la Buena Muerte</h3>
+      <span class="church-name">Parroquia Mayor de Santa Anna &mdash; C/ Santa Anna (Barri G&ograve;tic)</span>
+    </div>
+    <div class="cofradia-body">
+      <div class="cofradia-info">
+        <span class="founded-badge">Circa 1700 &mdash; +325 a&ntilde;os</span>
+        <h4>Historia</h4>
+        <p>Una de las congregaciones m&aacute;s antiguas de Barcelona, celebr&oacute; su 325 aniversario en 2025. Sus penitentes visten con vestimentas y capuchas, algunos descalzos arrastrando cadenas, con antorchas encendidas escoltando el paso en un ambiente de profundo recogimiento.</p>
+        <h4>Paso</h4>
+        <p><strong>Santo Cristo de la Buena Muerte:</strong> Imagen del Crucificado, portado por la P&iacute;a Uni&oacute;n de Portantes. Acompa&ntilde;ado por la Agrupaci&oacute;n Musical Cristo del Buen Amor.</p>
+      </div>
+      <div class="cofradia-info">
+        <h4>Procesi&oacute;n 2026</h4>
+        <p><strong>Domingo de Ramos</strong> (29 mar), 17:00&ndash;21:30</p>
+        <h4>Ruta</h4>
+        <ol class="route-steps">
+          <li>Parroquia de Santa Anna</li>
+          <li>C/ de Santa Anna</li>
+          <li>Av. Portal de l'&Agrave;ngel</li>
+          <li>Pla de la Seu (Catedral)</li>
+          <li>C/ del Bisbe</li>
+          <li>Pla&ccedil;a de Sant Jaume</li>
+          <li>C/ de Ferran</li>
+          <li>C/ d'Aviny&oacute;</li>
+          <li>C/ Ample</li>
+          <li>Bas&iacute;lica de la Merc&egrave; (y retorno)</li>
+        </ol>
+      </div>
+    </div>
+  </div>
+
+  <!-- COFRADIA 3: PURISIMA SANGRE -->
+  <div class="cofradia-card fade-in">
+    <div class="cofradia-header">
+      <h3>Real e Ilustre Archicofrad&iacute;a de la Pur&iacute;sima Sangre de Nuestro Se&ntilde;or Jesucristo</h3>
+      <span class="church-name">Bas&iacute;lica de Santa Mar&iacute;a del Pi &mdash; Pla&ccedil;a del Pi, 7 (Barri G&ograve;tic)</span>
+    </div>
+    <div class="cofradia-body">
+      <div class="cofradia-info">
+        <span class="founded-badge">Siglo XV &mdash; La m&aacute;s antigua</span>
+        <h4>Historia</h4>
+        <p>La cofrad&iacute;a penitencial m&aacute;s antigua de la Corona de Arag&oacute;n, establecida en el siglo XV. La Procesi&oacute;n de la Sangre est&aacute; documentada desde aproximadamente 1570, siendo la procesi&oacute;n con misterios m&aacute;s antigua de Espa&ntilde;a. El V&iacute;a Crucis se celebr&oacute; por primera vez en 1601. Tras casi 50 a&ntilde;os celebr&aacute;ndose solo en interiores, se recuper&oacute; para la v&iacute;a p&uacute;blica en 2025.</p>
+        <h4>Acto procesional</h4>
+        <p><strong>V&iacute;a Crucis de la Sangre:</strong> Solemne recorrido de las Estaciones de la Cruz por las calles del Barrio G&oacute;tico, en atm&oacute;sfera de silencio y recogimiento absolutos.</p>
+      </div>
+      <div class="cofradia-info">
+        <h4>V&iacute;a Crucis 2026</h4>
+        <p><strong>Jueves Santo</strong> (2 abr), 21:00&ndash;22:30</p>
+        <h4>Ruta</h4>
+        <ol class="route-steps">
+          <li>Pla&ccedil;a del Pi</li>
+          <li>Pla&ccedil;a de Sant Josep Oriol</li>
+          <li>C/ de la Palla</li>
+          <li>C/ dels Banys Nous</li>
+          <li>C/ del Call (barrio jud&iacute;o hist&oacute;rico)</li>
+          <li>Pla&ccedil;a de Sant Jaume</li>
+          <li>C/ del Bisbe &rarr; C/ de la Pietat</li>
+          <li>C/ dels Comtes &rarr; Pla de la Seu</li>
+          <li>Pla&ccedil;a Nova</li>
+          <li>C/ dels Boters &rarr; Pla&ccedil;a del Pi</li>
+        </ol>
+      </div>
+    </div>
+  </div>
+
+  <!-- COFRADIA 4: LAS ANGUSTIAS -->
+  <div class="cofradia-card fade-in">
+    <div class="cofradia-header">
+      <h3>Hermandad y Cofrad&iacute;a de Nuestra Se&ntilde;ora de las Angustias</h3>
+      <span class="church-name">Parroquia de Sant Jaume &mdash; C/ Ferran, 28 (Barri G&ograve;tic)</span>
+    </div>
+    <div class="cofradia-body">
+      <div class="cofradia-info">
+        <span class="founded-badge">Fundada en 1989</span>
+        <h4>Historia</h4>
+        <p>Fundada en 1989, recibi&oacute; aprobaci&oacute;n eclesi&aacute;stica en 1994. Su primera procesi&oacute;n oficial fue en Viernes Santo de 1997. El paso es portado al estilo costal por 30 portadores que entran y salen de la iglesia de rodillas debido a la altura de la imagen.</p>
+        <h4>Pasos</h4>
+        <p><strong>Nuestra Se&ntilde;ora de las Angustias:</strong> Talla en madera, posiblemente del siglo XVII, representando la Piedad. Con candelabros, arreglos florales y faldones bordados.</p>
+        <p><strong>Sant&iacute;simo Cristo de la Misericordia:</strong> Imagen del Crucificado.</p>
+      </div>
+      <div class="cofradia-info">
+        <h4>Procesi&oacute;n 2026</h4>
+        <p><strong>Viernes Santo</strong> (3 abr), 18:00&ndash;23:00</p>
+        <h4>Ruta</h4>
+        <ol class="route-steps">
+          <li>Iglesia de Sant Jaume (C/ Ferran)</li>
+          <li>C/ de Ferran</li>
+          <li>Las Ramblas</li>
+          <li>C/ del Cardenal Casanyas</li>
+          <li>Pla&ccedil;a del Pi</li>
+          <li>Pla&ccedil;a de Sant Josep Oriol</li>
+          <li>C/ de la Portaferrissa</li>
+          <li>Pla&ccedil;a Cucurulla &rarr; C/ dels Boters</li>
+          <li>Pla de la Seu (Catedral)</li>
+          <li>C/ de Santa Ll&uacute;cia &rarr; C/ del Bisbe</li>
+          <li>Pla&ccedil;a de Sant Jaume</li>
+          <li>C/ de Ferran &rarr; Sant Jaume</li>
+        </ol>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== IGLESIAS / CHURCHES ==================== -->
+<section id="iglesias">
+  <h2 class="section-title">Iglesias y Templos</h2>
+  <p class="section-subtitle">Los escenarios sagrados de la Semana Santa barcelonesa</p>
+  <div class="ornament">&loz; &#10013; &loz;</div>
+
+  <div class="churches-grid">
+    <div class="church-card fade-in">
+      <h3>Catedral de la Santa Creu i Santa Eul&agrave;lia</h3>
+      <p class="church-location">Pla de la Seu &mdash; Barri G&ograve;tic</p>
+      <p>Centro neuralg&iacute;co de la Semana Santa. Acoge la bendici&oacute;n de palmas, el Serm&oacute;n de las Siete Palabras ante el Santo Cristo de Lepanto (que esquiv&oacute; un ca&ntilde;onazo en la Batalla de Lepanto de 1571), la Vigilia Pascual y la Misa Solemne de Resurrecci&oacute;n con bendici&oacute;n papal.</p>
+    </div>
+    <div class="church-card fade-in">
+      <h3>Bas&iacute;lica de la Sagrada Familia</h3>
+      <p class="church-location">C/ Mallorca, 401 &mdash; Eixample</p>
+      <p>Adem&aacute;s de su programa lit&uacute;rgico completo, en 2026 ofrece el espect&aacute;culo de videomapping sobre la Fachada de la Pasi&oacute;n (esculturas de Subirachs) y un solemne V&iacute;a Crucis nocturno el Viernes Santo.</p>
+    </div>
+    <div class="church-card fade-in">
+      <h3>Bas&iacute;lica de Santa Mar&iacute;a del Pi</h3>
+      <p class="church-location">Pla&ccedil;a del Pi, 7 &mdash; Barri G&ograve;tic</p>
+      <p>Sede can&oacute;nica de la Archicofrad&iacute;a de la Pur&iacute;sima Sangre desde 1547. Punto de partida del hist&oacute;rico V&iacute;a Crucis de la Sangre del Jueves Santo, recuperado para la calle en 2025 tras 50 a&ntilde;os en interiores.</p>
+    </div>
+    <div class="church-card fade-in">
+      <h3>Parroquia de Sant Agust&iacute;</h3>
+      <p class="church-location">Pla&ccedil;a de Sant Agust&iacute;, 2 &mdash; El Raval</p>
+      <p>Sede de la Hermandad del Gran Poder y la Macarena. De aqu&iacute; parten las procesiones m&aacute;s concurridas de Barcelona: la Borriquita del Domingo de Ramos y la gran procesi&oacute;n del Viernes Santo.</p>
+    </div>
+    <div class="church-card fade-in">
+      <h3>Parroquia de Santa Anna</h3>
+      <p class="church-location">C/ de Santa Anna &mdash; Barri G&ograve;tic</p>
+      <p>Iglesia rom&aacute;nica-g&oacute;tica que alberga la Congregaci&oacute;n del Cristo de la Buena Muerte desde circa 1700. Origen de la procesi&oacute;n vespertina del Domingo de Ramos.</p>
+    </div>
+    <div class="church-card fade-in">
+      <h3>Parroquia de Sant Jaume</h3>
+      <p class="church-location">C/ Ferran, 28 &mdash; Barri G&ograve;tic</p>
+      <p>Sede de la Hermandad de las Angustias. Ocupa el antiguo convento de la Trinidad (exclaustrado en 1835). Los costaleros entran y salen de rodillas con el paso por la estrechez de la puerta.</p>
+    </div>
+    <div class="church-card fade-in">
+      <h3>Bas&iacute;lica de la Merc&egrave;</h3>
+      <p class="church-location">Pla&ccedil;a de la Merc&egrave; &mdash; Ciutat Vella</p>
+      <p>Dedicada a la patrona de Barcelona. Punto de paso de la Procesi&oacute;n de la Buena Muerte, que desciende desde el Barrio G&oacute;tico hasta este templo neocl&aacute;sico.</p>
+    </div>
+    <div class="church-card fade-in">
+      <h3>Santa Mar&iacute;a del Mar</h3>
+      <p class="church-location">Pla&ccedil;a de Santa Maria &mdash; El Born</p>
+      <p>La catedral del mar, joya del g&oacute;tico catal&aacute;n. Celebra la Misa de Pascua del Domingo de Resurrecci&oacute;n al mediod&iacute;a.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== MAPA ESQUEMATICO ==================== -->
+<section id="mapa">
+  <h2 class="section-title">Mapa de Procesiones</h2>
+  <p class="section-subtitle">Las rutas por el coraz&oacute;n de la Ciutat Vella</p>
+  <div class="ornament">&loz; &#10013; &loz;</div>
+
+  <div class="map-container fade-in">
+    <svg class="map-svg" viewBox="0 0 800 600" xmlns="http://www.w3.org/2000/svg">
+      <!-- Background -->
+      <rect width="800" height="600" fill="#f0e8d0"/>
+
+      <!-- Street grid (simplified Gothic Quarter) -->
+      <g stroke="#d4c5a0" stroke-width="1" fill="none">
+        <!-- Ramblas (vertical) -->
+        <line x1="250" y1="50" x2="250" y2="550" stroke="#c9a84c" stroke-width="4" opacity="0.4"/>
+        <!-- C/ Ferran -->
+        <line x1="250" y1="350" x2="550" y2="350" stroke="#c9a84c" stroke-width="2" opacity="0.3"/>
+        <!-- C/ Hospital -->
+        <line x1="100" y1="400" x2="300" y2="400" stroke="#c9a84c" stroke-width="2" opacity="0.3"/>
+        <!-- Portal de l'Angel -->
+        <line x1="280" y1="180" x2="450" y2="130" stroke="#c9a84c" stroke-width="2" opacity="0.3"/>
+        <!-- C/ Bisbe -->
+        <line x1="450" y1="200" x2="520" y2="320" stroke="#c9a84c" stroke-width="2" opacity="0.3"/>
+        <!-- C/ del Pi -->
+        <line x1="350" y1="250" x2="380" y2="340" stroke="#c9a84c" stroke-width="2" opacity="0.3"/>
+      </g>
+
+      <!-- ROUTE: Gran Poder y Macarena (burgundy) -->
+      <polyline points="150,420 250,400 250,300 250,200 290,180 420,140 470,170 470,200 400,230 370,280 360,320 300,340 250,350 250,400 150,420"
+        fill="none" stroke="#8b1538" stroke-width="3" stroke-dasharray="8,4" opacity="0.8"/>
+
+      <!-- ROUTE: Buena Muerte (purple) -->
+      <polyline points="320,160 290,180 420,140 460,175 470,200 510,310 520,340 460,350 400,360 370,380 550,450"
+        fill="none" stroke="#4a1463" stroke-width="3" stroke-dasharray="8,4" opacity="0.8"/>
+
+      <!-- ROUTE: Via Crucis de la Sangre (dark red) -->
+      <polyline points="370,280 340,270 340,300 400,320 520,320 510,250 470,200 430,220 370,240 370,280"
+        fill="none" stroke="#8b0000" stroke-width="3" stroke-dasharray="6,3" opacity="0.8"/>
+
+      <!-- ROUTE: Angustias (gold) -->
+      <polyline points="470,340 400,350 250,350 300,300 370,280 340,270 320,260 310,230 370,200 420,180 470,200 510,250 490,310 470,340"
+        fill="none" stroke="#8a6d1b" stroke-width="3" stroke-dasharray="8,4" opacity="0.8"/>
+
+      <!-- LANDMARKS -->
+      <!-- Catedral -->
+      <g transform="translate(470, 200)">
+        <rect x="-30" y="-20" width="60" height="40" fill="#5c0a1e" rx="3" stroke="#c9a84c" stroke-width="2"/>
+        <text x="0" y="4" text-anchor="middle" fill="#c9a84c" font-family="Cinzel, serif" font-size="8" font-weight="bold">CATEDRAL</text>
+      </g>
+
+      <!-- Pza Sant Agusti -->
+      <g transform="translate(150, 420)">
+        <circle r="15" fill="#5c0a1e" stroke="#c9a84c" stroke-width="2"/>
+        <text x="20" y="4" text-anchor="start" fill="#3a0613" font-family="Cinzel, serif" font-size="8" font-weight="bold">Pza. Sant Agust&iacute;</text>
+      </g>
+
+      <!-- Pza del Pi -->
+      <g transform="translate(370, 280)">
+        <circle r="12" fill="#5c0a1e" stroke="#c9a84c" stroke-width="2"/>
+        <text x="16" y="4" text-anchor="start" fill="#3a0613" font-family="Cinzel, serif" font-size="8" font-weight="bold">Pza. del Pi</text>
+      </g>
+
+      <!-- Pza Sant Jaume -->
+      <g transform="translate(510, 320)">
+        <circle r="12" fill="#5c0a1e" stroke="#c9a84c" stroke-width="2"/>
+        <text x="16" y="4" text-anchor="start" fill="#3a0613" font-family="Cinzel, serif" font-size="8" font-weight="bold">Pza. Sant Jaume</text>
+      </g>
+
+      <!-- Santa Anna -->
+      <g transform="translate(320, 160)">
+        <circle r="10" fill="#4a1463" stroke="#c9a84c" stroke-width="2"/>
+        <text x="14" y="4" text-anchor="start" fill="#3a0613" font-family="Cinzel, serif" font-size="8">Sta. Anna</text>
+      </g>
+
+      <!-- Basilica Merce -->
+      <g transform="translate(550, 450)">
+        <circle r="10" fill="#4a1463" stroke="#c9a84c" stroke-width="2"/>
+        <text x="-60" y="-14" text-anchor="start" fill="#3a0613" font-family="Cinzel, serif" font-size="8">Bas. de la Merc&egrave;</text>
+      </g>
+
+      <!-- Sant Jaume church -->
+      <g transform="translate(470, 340)">
+        <circle r="10" fill="#8a6d1b" stroke="#c9a84c" stroke-width="2"/>
+        <text x="14" y="-4" text-anchor="start" fill="#3a0613" font-family="Cinzel, serif" font-size="8">Ig. Sant Jaume</text>
+      </g>
+
+      <!-- Las Ramblas label -->
+      <text x="230" y="290" text-anchor="end" fill="#c9a84c" font-family="Cinzel, serif" font-size="11" font-weight="bold" transform="rotate(-90, 230, 290)">LAS RAMBLAS</text>
+
+      <!-- Portal de l'Angel label -->
+      <text x="360" y="145" fill="#c9a84c" font-family="Cinzel, serif" font-size="8" transform="rotate(-15, 360, 145)">Portal de l'&Agrave;ngel</text>
+
+      <!-- Boqueria label -->
+      <text x="250" y="315" fill="#8a6d1b" font-family="EB Garamond, serif" font-size="9" font-style="italic">La Boqueria</text>
+
+      <!-- Title cartouche -->
+      <g transform="translate(650, 50)">
+        <rect x="-80" y="-25" width="160" height="50" fill="#3a0613" rx="3" stroke="#c9a84c" stroke-width="2"/>
+        <text x="0" y="-5" text-anchor="middle" fill="#c9a84c" font-family="Cinzel Decorative, serif" font-size="10">Ciutat Vella</text>
+        <text x="0" y="12" text-anchor="middle" fill="#e8d48b" font-family="EB Garamond, serif" font-size="9" font-style="italic">Rutas procesionales</text>
+      </g>
+
+      <!-- Compass rose -->
+      <g transform="translate(720, 530)">
+        <circle r="25" fill="none" stroke="#c9a84c" stroke-width="1" opacity="0.5"/>
+        <text x="0" y="-12" text-anchor="middle" fill="#c9a84c" font-family="Cinzel, serif" font-size="12" font-weight="bold">N</text>
+        <line x1="0" y1="-8" x2="0" y2="8" stroke="#c9a84c" stroke-width="1.5"/>
+        <line x1="-8" y1="0" x2="8" y2="0" stroke="#c9a84c" stroke-width="1"/>
+        <polygon points="0,-8 -3,0 3,0" fill="#c9a84c"/>
+      </g>
+    </svg>
+
+    <div class="map-legend">
+      <div class="legend-item"><div class="legend-dot" style="background:#8b1538"></div> Gran Poder y Macarena</div>
+      <div class="legend-item"><div class="legend-dot" style="background:#4a1463"></div> Buena Muerte</div>
+      <div class="legend-item"><div class="legend-dot" style="background:#8b0000"></div> V&iacute;a Crucis de la Sangre</div>
+      <div class="legend-item"><div class="legend-dot" style="background:#8a6d1b"></div> Angustias</div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== TRADITIONS ==================== -->
+<section id="tradiciones">
+  <h2 class="section-title">Tradiciones y Cultura</h2>
+  <p class="section-subtitle">El rico patrimonio que acompa&ntilde;a la Semana Santa en Barcelona y Catalu&ntilde;a</p>
+  <div class="ornament">&loz; &#10013; &loz;</div>
+
+  <div class="traditions-grid">
+    <div class="tradition-card fade-in">
+      <div class="tradition-icon">&#127796;</div>
+      <h3>Bendici&oacute;n de Palmas</h3>
+      <p>La Rambla de Catalunya acoge la tradicional feria de venta de palmas, palmones (palmas elaboradamente trenzadas) y ramos de laurel. Los padrinos compran estos regalos para sus ahijados, que los llevan a bendecir. Una vez benditos, se cuelgan en los balcones para atraer la buena fortuna y protecci&oacute;n espiritual al hogar.</p>
+    </div>
+    <div class="tradition-card fade-in">
+      <div class="tradition-icon">&#127856;</div>
+      <h3>Mona de Pascua</h3>
+      <p>Tradici&oacute;n por excelencia de la Pascua catalana, documentada desde el siglo XV. Originalmente un bizcocho coronado con huevos duros (tantos como a&ntilde;os del ni&ntilde;o, hasta doce). Hoy, las monas son elaboradas esculturas de chocolate. Los padrinos y abuelos las regalan a sus ahijados y nietos el Lunes de Pascua, d&iacute;a de meriendas familiares al aire libre.</p>
+    </div>
+    <div class="tradition-card fade-in">
+      <div class="tradition-icon">&#127926;</div>
+      <h3>Caramelles</h3>
+      <p>Tradici&oacute;n exclusivamente catalana: coros recorren los pueblos cantando para anunciar la Pascua Florida y la llegada de la primavera. Documentadas desde el siglo XVI, se acompa&ntilde;an de flabiol (flauta catalana), tambores, aro, buiro y viol&iacute;n de pastor. Se cantan el Domingo y Lunes de Pascua como expresi&oacute;n de alegr&iacute;a por la Resurrecci&oacute;n.</p>
+    </div>
+    <div class="tradition-card fade-in">
+      <div class="tradition-icon">&#128567;</div>
+      <h3>Nazarenos y Capirotes</h3>
+      <p>Los miembros de las cofrad&iacute;as procesionan con t&uacute;nicas largas y capirotes c&oacute;nicos que cubren el rostro, tradici&oacute;n que simboliza el deseo de vivir la penitencia en anonimato. Cada hermandad tiene su propia combinaci&oacute;n de colores. En Barcelona, el estilo reproduce la est&eacute;tica andaluza &laquo;en clave catalana&raquo;: m&aacute;s contenida y contemplativa.</p>
+    </div>
+    <div class="tradition-card fade-in">
+      <div class="tradition-icon">&#127925;</div>
+      <h3>Saetas y M&uacute;sica Procesional</h3>
+      <p>Canto flamenco improvisado sin acompa&ntilde;amiento musical, lanzado desde los balcones al paso de las procesiones como ofrenda espiritual. Las bandas de cornetas y tambores proporcionan el ritmo marcial. En la tradici&oacute;n hist&oacute;rica barcelonesa, los cortejos iban acompa&ntilde;ados de &laquo;trompetas dolientes&raquo; y &laquo;tambores de duelo&raquo;.</p>
+    </div>
+    <div class="tradition-card fade-in">
+      <div class="tradition-icon">&#127849;</div>
+      <h3>Bunyols de Quaresma</h3>
+      <p>Bu&ntilde;uelos de an&iacute;s espolvoreados con az&uacute;car, consumidos tradicionalmente los mi&eacute;rcoles y viernes de Cuaresma. En el Empord&agrave; se conocen como brunyols. Junto con las torrijas (pan empapado en leche con canela y frito), el bacalao preparado de m&uacute;ltiples formas y la coca de verduras, forman la gastronom&iacute;a cuaresmal.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== HISTORIA ==================== -->
+<section id="historia">
+  <h2 class="section-title">Historia y Contexto</h2>
+  <p class="section-subtitle">De la tradici&oacute;n medieval a la recuperaci&oacute;n contempor&aacute;nea</p>
+  <div class="ornament">&loz; &#10013; &loz;</div>
+
+  <div class="baroque-frame fade-in">
+    <div class="history-content">
+      <p>Barcelona fue una de las primeras ciudades de Espa&ntilde;a en celebrar procesiones de Semana Santa. La Procesi&oacute;n de la Sangre, vinculada a la Archicofrad&iacute;a de la Pur&iacute;sima Sangre e instituida can&oacute;nicamente en la Bas&iacute;lica del Pi desde 1547, est&aacute; documentada desde aproximadamente 1570. Esto la convierte en una de las procesiones con misterios m&aacute;s antiguas de Espa&ntilde;a, anterior a muchas de las famosas procesiones andaluzas.</p>
+
+      <p>Sin embargo, a partir de los a&ntilde;os sesenta del siglo XX, pr&aacute;cticamente todos los actos tradicionales que caracterizaban la Semana Santa barcelonesa desaparecieron. La creciente secularizaci&oacute;n de la sociedad catalana, combinada con los cambios pol&iacute;ticos y sociales de la &eacute;poca, provoc&oacute; un declive abrupto de la observancia religiosa p&uacute;blica.</p>
+
+      <div class="history-highlight">
+        En 1965, un grupo de inmigrantes andaluces fund&oacute; la Hermandad del Gran Poder y la Esperanza Macarena, con autorizaci&oacute;n de la Hermandad sevillana. Su primera Estaci&oacute;n de Penitencia en 1966 fue el nexo cr&iacute;tico que mantuvo viva la tradici&oacute;n procesional en Barcelona cuando todo lo dem&aacute;s hab&iacute;a desaparecido.
+      </div>
+
+      <p>Poco a poco, diversos actos tradicionales fueron recuper&aacute;ndose y nuevos se incorporaron. El Consejo General de Hermandades y Cofrad&iacute;as de la Archidi&oacute;cesis de Barcelona agrupa hoy aproximadamente 80 hermandades con alrededor de 15.000 cofrades. Un hito fundamental lleg&oacute; en 2025 con la recuperaci&oacute;n del hist&oacute;rico V&iacute;a Crucis de la Sangre para la v&iacute;a p&uacute;blica, tras medio siglo celebr&aacute;ndose solo en interiores.</p>
+
+      <p>La Semana Santa barcelonesa es fundamentalmente diferente de la andaluza: m&aacute;s &iacute;ntima, contemplativa y contenida. Mientras Sevilla o M&aacute;laga viven la Semana Santa como el evento cultural definitorio del a&ntilde;o, en Barcelona es una tradici&oacute;n entre muchas en una ciudad m&aacute;s secular y cosmopolita. Es una expresi&oacute;n h&iacute;brida que mantiene elementos catalanes &mdash;la bendici&oacute;n de palmas, la mona, las caramelles&mdash; junto a la est&eacute;tica andaluza tra&iacute;da por la inmigraci&oacute;n del sur.</p>
+
+      <p>En 2026, las grandes cofrad&iacute;as catalanas se describen como reafirmando sus tradiciones mientras trabajan por involucrar a nuevas generaciones de miembros y voluntarios, en un di&aacute;logo constante entre fidelidad a los ritos heredados y apertura al futuro.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== BARRIOS ==================== -->
+<section id="barrios">
+  <h2 class="section-title">Procesiones por Barrios</h2>
+  <p class="section-subtitle">Actos en los distritos de Barcelona m&aacute;s all&aacute; de la Ciutat Vella</p>
+  <div class="ornament">&loz; &#10013; &loz;</div>
+
+  <div class="accordion-item">
+    <div class="accordion-header" onclick="toggleAccordion(this)">
+      <span>Sants-Montju&iuml;c</span>
+      <span class="arrow">&#9660;</span>
+    </div>
+    <div class="accordion-body">
+      <div class="event-item">
+        <div class="event-time">Dom. Ramos, 11:30&ndash;13:30</div>
+        <div class="event-name">Procesi&oacute;n desde Jardins de Can Mantega</div>
+        <div class="event-location">C/ Joan G&uuml;ell &rarr; C/ Roses</div>
+      </div>
+      <div class="event-item">
+        <div class="event-time">Vie. Santo, 09:00&ndash;14:30</div>
+        <div class="event-name">V&iacute;a Crucis Cat&oacute;licos Filipinos</div>
+        <div class="event-location">Pza. de la Bella Dorita (Paral&middot;lel) &rarr; Castell de Montju&iuml;c</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="accordion-item">
+    <div class="accordion-header" onclick="toggleAccordion(this)">
+      <span>Sarri&agrave;-Sant Gervasi</span>
+      <span class="arrow">&#9660;</span>
+    </div>
+    <div class="accordion-body">
+      <div class="event-item">
+        <div class="event-time">Dom. Ramos, 10:15&ndash;13:00</div>
+        <div class="event-name">Procesi&oacute;n Parroquia de Santa Cec&iacute;lia</div>
+        <div class="event-location">C/ Mas Yebra &rarr; Pg. de Sant Gervasi</div>
+      </div>
+      <div class="event-item">
+        <div class="event-time">Vie. Santo, 10:45&ndash;12:00</div>
+        <div class="event-name">V&iacute;a Crucis por la C/ Major de Sarri&agrave;</div>
+        <div class="event-location">Centro de Sarri&agrave;</div>
+      </div>
+      <div class="event-item">
+        <div class="event-time">Vie. Santo, 12:00&ndash;13:30</div>
+        <div class="event-name">V&iacute;a Crucis al Monasterio de Pedralbes</div>
+        <div class="event-location">Av. Esplugues &rarr; Reial Monestir de Pedralbes</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="accordion-item">
+    <div class="accordion-header" onclick="toggleAccordion(this)">
+      <span>L'Eixample</span>
+      <span class="arrow">&#9660;</span>
+    </div>
+    <div class="accordion-body">
+      <div class="event-item">
+        <div class="event-time">Vie. Santo, 10:30</div>
+        <div class="event-name">V&iacute;a Crucis Interparroquial</div>
+        <div class="event-location">Rbla. Catalunya 115 &rarr; C/ Balmes 78</div>
+      </div>
+      <div class="event-item">
+        <div class="event-time">Vie. Santo, 18:00</div>
+        <div class="event-name">V&iacute;a Crucis Interparroquial con costaleros</div>
+        <div class="event-location">Desde Pur&iacute;sima Concepci&oacute; (C/ Arag&oacute; 299)</div>
+      </div>
+      <div class="event-item">
+        <div class="event-time">Vie. Santo, 20:15</div>
+        <div class="event-name">Escenas de la Pasi&oacute;n</div>
+        <div class="event-location">Pur&iacute;sima Concepci&oacute;</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="accordion-item">
+    <div class="accordion-header" onclick="toggleAccordion(this)">
+      <span>Gr&agrave;cia</span>
+      <span class="arrow">&#9660;</span>
+    </div>
+    <div class="accordion-body">
+      <div class="event-item">
+        <div class="event-time">Vie. Santo, 11:00&ndash;13:00</div>
+        <div class="event-name">V&iacute;a Crucis</div>
+        <div class="event-location">Parr. Corpus Christi &rarr; Sta. Maria de Gr&agrave;cia</div>
+      </div>
+      <div class="event-item">
+        <div class="event-time">S&aacute;b. Santo, 22:30&ndash;23:15</div>
+        <div class="event-name">Bendici&oacute;n del Fuego</div>
+        <div class="event-location">C/ Mare de D&eacute;u de la Salut</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="accordion-item">
+    <div class="accordion-header" onclick="toggleAccordion(this)">
+      <span>Horta-Guinard&oacute;</span>
+      <span class="arrow">&#9660;</span>
+    </div>
+    <div class="accordion-body">
+      <div class="event-item">
+        <div class="event-time">Vie. Santo, 11:00&ndash;13:00</div>
+        <div class="event-name">V&iacute;a Crucis</div>
+        <div class="event-location">Pza. Moss&egrave;n Eduard Piquer &rarr; Pza. Salvador Allende</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="accordion-item">
+    <div class="accordion-header" onclick="toggleAccordion(this)">
+      <span>Nou Barris</span>
+      <span class="arrow">&#9660;</span>
+    </div>
+    <div class="accordion-body">
+      <div class="event-item">
+        <div class="event-time">Vie. Santo, 09:00&ndash;11:00</div>
+        <div class="event-name">V&iacute;a Crucis</div>
+        <div class="event-location">C/ Aneto &rarr; Parc Tur&oacute; de la Peira</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="accordion-item">
+    <div class="accordion-header" onclick="toggleAccordion(this)">
+      <span>Sant Mart&iacute;</span>
+      <span class="arrow">&#9660;</span>
+    </div>
+    <div class="accordion-body">
+      <div class="event-item">
+        <div class="event-time">Vie. Santo, 12:00</div>
+        <div class="event-name">V&iacute;a Crucis</div>
+        <div class="event-location">C/ Ramon Turr&oacute; &rarr; C/ &Agrave;vila &rarr; Av. Ic&agrave;ria &rarr; C/ Badajoz</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="accordion-item">
+    <div class="accordion-header" onclick="toggleAccordion(this)">
+      <span>Les Corts</span>
+      <span class="arrow">&#9660;</span>
+    </div>
+    <div class="accordion-body">
+      <div class="event-item">
+        <div class="event-time">Vie. Santo, 08:00&ndash;09:00</div>
+        <div class="event-name">V&iacute;a Crucis matinal</div>
+        <div class="event-location">Av. Madrid &rarr; C/ Juan de Sada &rarr; C/ Roger i Arizala</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== FOOTER ==================== -->
+<footer>
+  <div class="footer-cross">&#10013;</div>
+  <h3>Semana Santa Barcelona 2026</h3>
+  <p>Del 29 de marzo al 5 de abril</p>
+  <div class="ornament ornament-sm" style="color:var(--gold)">&loz; &#10049; &loz;</div>
+  <p>Fuentes: Ajuntament de Barcelona (Oficina d'Afers Religiosos), Arquebisbat de Barcelona, Catalunya Religi&oacute;, Consejo General de Hermandades y Cofrad&iacute;as, p&aacute;ginas oficiales de las cofrad&iacute;as.</p>
+  <p class="footer-note">Los horarios y rutas son aproximados y pueden sufrir cambios. El seguimiento en vivo es una estimaci&oacute;n basada en horarios publicados, no es tracking GPS real. Consulta fuentes oficiales para confirmaci&oacute;n.</p>
+</footer>
+
+<!-- ==================== JAVASCRIPT ==================== -->
+<script>
+// =============================================
+// DATA: All processions with timing & waypoints
+// =============================================
+const PROCESSIONS = [
+  {
+    id: 'borriquita',
+    name: 'Procesión de la Borriquita',
+    cofradia: 'Hd. Gran Poder y Macarena',
+    date: '2026-03-29',
+    startTime: '10:00',
+    endTime: '13:00',
+    dayLabel: 'Dom. de Ramos',
+    paso: 'Entrada de Jesús en Jerusalén — con burrito',
+    waypoints: [
+      { name: 'Pza. de Sant Agustí', time: 0 },
+      { name: 'C/ del Hospital', time: 0.1 },
+      { name: 'Pla de la Boqueria', time: 0.2 },
+      { name: 'Las Ramblas (subiendo)', time: 0.35 },
+      { name: 'C/ de Santa Anna', time: 0.5 },
+      { name: 'Av. Portal de l\'Àngel', time: 0.55 },
+      { name: 'C/ Cucurulla → Portaferrissa', time: 0.7 },
+      { name: 'Las Ramblas (bajando)', time: 0.8 },
+      { name: 'C/ del Hospital', time: 0.9 },
+      { name: 'Pza. de Sant Agustí', time: 1 }
+    ]
+  },
+  {
+    id: 'buena-muerte',
+    name: 'Proc. Cristo de la Buena Muerte',
+    cofradia: 'Congregación Buena Muerte',
+    date: '2026-03-29',
+    startTime: '17:00',
+    endTime: '21:30',
+    dayLabel: 'Dom. de Ramos',
+    paso: 'Stmo. Cristo de la Buena Muerte — Crucificado',
+    waypoints: [
+      { name: 'Parroquia de Santa Anna', time: 0 },
+      { name: 'C/ de Santa Anna', time: 0.05 },
+      { name: 'Av. Portal de l\'Àngel', time: 0.15 },
+      { name: 'Pla de la Seu (Catedral)', time: 0.3 },
+      { name: 'C/ del Bisbe', time: 0.4 },
+      { name: 'Plaça de Sant Jaume', time: 0.5 },
+      { name: 'C/ de Ferran → C/ d\'Avinyó', time: 0.6 },
+      { name: 'C/ Ample', time: 0.7 },
+      { name: 'Basílica de la Mercè', time: 0.8 },
+      { name: 'Retorno → Santa Anna', time: 1 }
+    ]
+  },
+  {
+    id: 'via-crucis-sangre',
+    name: 'Vía Crucis de la Sangre',
+    cofradia: 'Archicofradía de la Purísima Sangre',
+    date: '2026-04-02',
+    startTime: '21:00',
+    endTime: '22:30',
+    dayLabel: 'Jueves Santo',
+    paso: 'Estaciones de la Cruz — solemne y silencioso',
+    waypoints: [
+      { name: 'Plaça del Pi', time: 0 },
+      { name: 'Pza. de Sant Josep Oriol', time: 0.05 },
+      { name: 'C/ de la Palla', time: 0.15 },
+      { name: 'C/ dels Banys Nous', time: 0.25 },
+      { name: 'C/ del Call (barrio judío)', time: 0.35 },
+      { name: 'Plaça de Sant Jaume', time: 0.5 },
+      { name: 'C/ del Bisbe → Pla de la Seu', time: 0.65 },
+      { name: 'Plaça Nova', time: 0.8 },
+      { name: 'C/ dels Boters → C/ del Pi', time: 0.9 },
+      { name: 'Plaça del Pi', time: 1 }
+    ]
+  },
+  {
+    id: 'gran-poder',
+    name: 'Proc. Gran Poder y Macarena',
+    cofradia: 'Hd. Gran Poder y Macarena',
+    date: '2026-04-03',
+    startTime: '17:00',
+    endTime: '23:00',
+    dayLabel: 'Viernes Santo',
+    paso: 'Jesús del Gran Poder + Virgen Macarena bajo palio',
+    waypoints: [
+      { name: 'Pza. de Sant Agustí', time: 0 },
+      { name: 'C/ del Hospital', time: 0.05 },
+      { name: 'Pla de la Boqueria', time: 0.12 },
+      { name: 'Las Ramblas (subiendo)', time: 0.2 },
+      { name: 'C/ de Santa Anna', time: 0.3 },
+      { name: 'Av. Portal de l\'Àngel', time: 0.35 },
+      { name: 'C/ dels Arcs', time: 0.4 },
+      { name: 'Av. de la Catedral / Plaça Nova', time: 0.5 },
+      { name: 'C/ dels Boters → C/ del Pi', time: 0.6 },
+      { name: 'Plaça del Pi', time: 0.7 },
+      { name: 'C/ Cardenal Casanyas → Boqueria', time: 0.8 },
+      { name: 'C/ del Hospital', time: 0.9 },
+      { name: 'Pza. de Sant Agustí', time: 1 }
+    ]
+  },
+  {
+    id: 'angustias',
+    name: 'Proc. Ntra. Sra. de las Angustias',
+    cofradia: 'Hd. de las Angustias',
+    date: '2026-04-03',
+    startTime: '18:00',
+    endTime: '23:00',
+    dayLabel: 'Viernes Santo',
+    paso: 'Piedad (s. XVII) + Cristo de la Misericordia — 30 costaleros',
+    waypoints: [
+      { name: 'Iglesia de Sant Jaume (C/ Ferran)', time: 0 },
+      { name: 'C/ de Ferran', time: 0.05 },
+      { name: 'Las Ramblas', time: 0.12 },
+      { name: 'C/ Cardenal Casanyas', time: 0.2 },
+      { name: 'Plaça del Pi', time: 0.3 },
+      { name: 'C/ Portaferrissa → Cucurulla', time: 0.4 },
+      { name: 'C/ dels Boters → Pla de la Seu', time: 0.55 },
+      { name: 'Catedral', time: 0.6 },
+      { name: 'C/ Sta. Llúcia → C/ del Bisbe', time: 0.7 },
+      { name: 'Plaça de Sant Jaume', time: 0.85 },
+      { name: 'C/ de Ferran', time: 0.92 },
+      { name: 'Iglesia de Sant Jaume', time: 1 }
+    ]
+  },
+  {
+    id: 'resurreccion',
+    name: 'Procesión de la Resurrección',
+    cofradia: 'Hd. Gran Poder y Macarena',
+    date: '2026-04-05',
+    startTime: '08:45',
+    endTime: '10:00',
+    dayLabel: 'Dom. Pascua',
+    paso: 'Cristo Resucitado',
+    waypoints: [
+      { name: 'C/ Arc de Sant Agustí', time: 0 },
+      { name: 'C/ del Hospital', time: 0.4 },
+      { name: 'Plaça de Sant Agustí', time: 1 }
+    ]
+  }
+];
+
+// =============================================
+// TRACKER: Real-time procession tracking
+// =============================================
+function parseTime(dateStr, timeStr) {
+  const [h, m] = timeStr.split(':').map(Number);
+  const d = new Date(dateStr + 'T00:00:00');
+  d.setHours(h, m, 0, 0);
+  return d;
+}
+
+function getProcessionStatus(proc, now) {
+  const start = parseTime(proc.date, proc.startTime);
+  const end = parseTime(proc.date, proc.endTime);
+
+  if (now < start) {
+    const diff = start - now;
+    const hours = Math.floor(diff / 3600000);
+    const mins = Math.floor((diff % 3600000) / 60000);
+    let timeStr;
+    if (hours > 48) {
+      const days = Math.floor(hours / 24);
+      timeStr = `en ${days} días`;
+    } else if (hours > 0) {
+      timeStr = `en ${hours}h ${mins}min`;
+    } else {
+      timeStr = `en ${mins} minutos`;
+    }
+    return { status: 'upcoming', progress: 0, timeStr, location: null };
+  }
+
+  if (now > end) {
+    return { status: 'finished', progress: 1, timeStr: 'Finalizada', location: null };
+  }
+
+  // LIVE!
+  const totalDuration = end - start;
+  const elapsed = now - start;
+  const progress = Math.min(elapsed / totalDuration, 1);
+
+  // Find current waypoint
+  let currentWP = proc.waypoints[0];
+  let nextWP = proc.waypoints[1] || proc.waypoints[0];
+  for (let i = 0; i < proc.waypoints.length - 1; i++) {
+    if (progress >= proc.waypoints[i].time && progress < proc.waypoints[i + 1].time) {
+      currentWP = proc.waypoints[i];
+      nextWP = proc.waypoints[i + 1];
+      break;
+    }
+  }
+  if (progress >= proc.waypoints[proc.waypoints.length - 1].time) {
+    currentWP = proc.waypoints[proc.waypoints.length - 1];
+    nextWP = null;
+  }
+
+  return {
+    status: 'live',
+    progress,
+    timeStr: 'EN VIVO AHORA',
+    location: currentWP.name,
+    nextLocation: nextWP ? nextWP.name : 'Llegando al destino'
+  };
+}
+
+function renderTracker() {
+  const now = new Date();
+  const container = document.getElementById('trackerCards');
+  const statusTitle = document.getElementById('statusTitle');
+  const statusText = document.getElementById('statusText');
+
+  // Semana Santa date range
+  const ssStart = new Date('2026-03-29T00:00:00');
+  const ssEnd = new Date('2026-04-05T23:59:59');
+
+  let liveCount = 0;
+  let upcomingToday = 0;
+  const todayStr = now.toISOString().split('T')[0];
+
+  let html = '';
+
+  // Sort: live first, then upcoming today, then upcoming future, then finished
+  const sorted = [...PROCESSIONS].map(p => {
+    const s = getProcessionStatus(p, now);
+    return { ...p, ...s };
+  }).sort((a, b) => {
+    const order = { live: 0, upcoming: 1, finished: 2 };
+    if (order[a.status] !== order[b.status]) return order[a.status] - order[b.status];
+    return new Date(a.date + 'T' + a.startTime) - new Date(b.date + 'T' + b.startTime);
+  });
+
+  sorted.forEach(p => {
+    if (p.status === 'live') liveCount++;
+    if (p.status === 'upcoming' && p.date === todayStr) upcomingToday++;
+
+    const cardClass = p.status === 'live' ? 'active-now' : p.status === 'finished' ? 'past' : '';
+    const statusClass = p.status === 'live' ? 'status-live' : p.status === 'upcoming' ? 'status-upcoming' : 'status-finished';
+    const statusLabel = p.status === 'live' ? '<span class="live-dot"></span> EN VIVO' : p.status === 'upcoming' ? p.timeStr : 'Finalizada';
+
+    html += `
+      <div class="tracker-card ${cardClass}">
+        <div class="card-day-badge">${p.dayLabel}</div>
+        <span class="card-status-label ${statusClass}">${statusLabel}</span>
+        <div class="card-cofradia">${p.name}</div>
+        <div class="card-paso">${p.paso}</div>
+        <div class="card-time">&#9200; ${p.startTime} – ${p.endTime}</div>
+        <div class="card-progress">
+          <div class="card-progress-bar" style="width:${p.progress * 100}%"></div>
+        </div>
+        ${p.status === 'live' ? `
+          <div class="card-location">
+            <strong>&#128205; Ahora:</strong> ${p.location}<br>
+            <strong>&#10145; Siguiente:</strong> ${p.nextLocation}
+          </div>
+        ` : ''}
+      </div>
+    `;
+  });
+
+  container.innerHTML = html;
+
+  // Update status header
+  if (now < ssStart) {
+    const days = Math.ceil((ssStart - now) / 86400000);
+    statusTitle.textContent = `Faltan ${days} días para la Semana Santa`;
+    statusText.textContent = 'Las procesiones comenzarán el Domingo de Ramos, 29 de marzo de 2026.';
+  } else if (now > ssEnd) {
+    statusTitle.textContent = 'La Semana Santa 2026 ha finalizado';
+    statusText.textContent = '¡Feliz Pascua! Nos vemos el año que viene.';
+  } else if (liveCount > 0) {
+    statusTitle.innerHTML = `<span class="live-badge"><span class="live-dot"></span> ${liveCount} PROCESIÓN${liveCount > 1 ? 'ES' : ''} EN LA CALLE</span>`;
+    statusText.textContent = '¡Hay procesiones ahora mismo! Mira abajo para ver dónde se encuentran.';
+  } else if (upcomingToday > 0) {
+    statusTitle.textContent = `${upcomingToday} procesión${upcomingToday > 1 ? 'es' : ''} programada${upcomingToday > 1 ? 's' : ''} hoy`;
+    statusText.textContent = 'No hay procesiones en este momento. Mira los horarios de hoy más abajo.';
+  } else {
+    statusTitle.textContent = 'No hay procesiones programadas ahora';
+    statusText.textContent = 'Consulta el programa completo para ver los próximos actos.';
+  }
+}
+
+// =============================================
+// CLOCK
+// =============================================
+function updateClock() {
+  const now = new Date();
+  const timeEl = document.getElementById('liveTime');
+  const dateEl = document.getElementById('liveDate');
+
+  timeEl.textContent = now.toLocaleTimeString('es-ES', { hour: '2-digit', minute: '2-digit', second: '2-digit' });
+
+  const dayNames = ['Domingo', 'Lunes', 'Martes', 'Miércoles', 'Jueves', 'Viernes', 'Sábado'];
+  const monthNames = ['enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre'];
+  dateEl.textContent = `${dayNames[now.getDay()]}, ${now.getDate()} de ${monthNames[now.getMonth()]} de ${now.getFullYear()}`;
+}
+
+// =============================================
+// NAVIGATION
+// =============================================
+document.getElementById('navToggle').addEventListener('click', () => {
+  document.getElementById('navLinks').classList.toggle('open');
+});
+
+// Close mobile nav on link click
+document.querySelectorAll('.nav-links a').forEach(link => {
+  link.addEventListener('click', () => {
+    document.getElementById('navLinks').classList.remove('open');
+  });
+});
+
+// Active nav highlighting
+const sections = document.querySelectorAll('section[id]');
+window.addEventListener('scroll', () => {
+  const scrollY = window.scrollY + 100;
+  sections.forEach(section => {
+    const top = section.offsetTop;
+    const height = section.offsetHeight;
+    const id = section.getAttribute('id');
+    const link = document.querySelector(`.nav-links a[href="#${id}"]`);
+    if (link) {
+      if (scrollY >= top && scrollY < top + height) {
+        link.classList.add('active');
+      } else {
+        link.classList.remove('active');
+      }
+    }
+  });
+});
+
+// =============================================
+// ACCORDION
+// =============================================
+function toggleAccordion(header) {
+  const item = header.parentElement;
+  item.classList.toggle('open');
+}
+
+// =============================================
+// SCROLL ANIMATIONS
+// =============================================
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('visible');
+    }
+  });
+}, { threshold: 0.1 });
+
+document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+
+// =============================================
+// INIT
+// =============================================
+updateClock();
+renderTracker();
+setInterval(updateClock, 1000);
+setInterval(renderTracker, 30000); // Update tracker every 30s
+</script>
+
+</body>
+</html>
